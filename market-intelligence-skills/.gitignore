@@ -1,0 +1,8 @@
+# Never commit internal or client data
+private/*
+!private/README.md
+runs/
+*.env
+.env
+__pycache__/
+*.pyc

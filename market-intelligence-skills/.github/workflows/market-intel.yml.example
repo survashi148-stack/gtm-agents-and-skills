@@ -1,0 +1,30 @@
+# Rename to market-intel.yml to turn on. Needs the repo secret ANTHROPIC_API_KEY.
+# Runs a daily alert and a Monday digest, and keeps the outputs as workflow artifacts.
+name: market-intel
+on:
+  schedule:
+    - cron: "30 2 * * *"     # daily 02:30 UTC
+    - cron: "0 3 * * 1"      # Monday 03:00 UTC
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        region: [us, uki, anz]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r agent/requirements.txt
+      - name: Run agent
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          MODE=daily
+          if [ "$(date -u +%u)" = "1" ] && [ "$(date -u +%H)" = "03" ]; then MODE=digest; fi
+          python agent/mi_agent.py --profile profiles/example-sharefile --region ${{ matrix.region }} --mode $MODE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: market-intel-${{ matrix.region }}
+          path: runs/

@@ -1,0 +1,25 @@
+region: ""
+countries: []
+currencies: []
+languages: []
+regulators:
+  privacy: []
+  cyber: []
+  financial: []
+  sector: []
+key_instruments:
+  - name: ""
+    status: ""        # in-force | commencing YYYY-MM-DD | bill | consultation | proposed
+    last_checked: ""
+    primary_source: ""
+buyer_norms: []
+channels: []
+data_residency: ""
+verticals:
+  - name: ""
+    triggers: []
+communities:
+  subreddits: []
+  forums: []
+feeds: []
+events: []

@@ -1,0 +1,39 @@
+region: ANZ
+countries: [Australia, New Zealand]
+currencies: [AUD, NZD]
+languages: [en-AU, en-NZ]
+regulators:
+  privacy: [OAIC (AU), Office of the Privacy Commissioner (NZ)]
+  cyber: [Department of Home Affairs and ASD/ACSC (AU), NCSC NZ]
+  financial: [APRA, ASIC, AUSTRAC (AU), RBNZ, FMA, DIA AML supervision (NZ)]
+  sector: [Tax Practitioners Board, Law Societies and Legal Services Councils, CA ANZ, CPA Australia]
+key_instruments:
+  - {name: "AML/CTF Amendment Act 2024 - Tranche 2 (lawyers, accountants, conveyancers, real estate, TCSPs)", status: "in force 1 Jul 2026", last_checked: 2026-12-24, primary_source: "austrac.gov.au"}
+  - {name: "Privacy and Other Legislation Amendment Act 2024 (Tranche 1)", status: "Royal Assent 10 Dec 2024; staged commencement", last_checked: 2026-12-24, primary_source: "legislation.gov.au"}
+  - {name: "Privacy Amendment (Personal Data Protection) Bill 2026 (Tranche 2 exposure draft)", status: "exposure draft 31 Aug 2026; consultation closed 18 Sep 2026; no start date", last_checked: 2026-12-24, primary_source: "ag.gov.au"}
+  - {name: "Cyber Security Act 2024 - ransomware payment reporting", status: "in force 30 May 2025 (turnover > A$3M, 72 hours)", last_checked: 2026-12-24, primary_source: "homeaffairs.gov.au"}
+  - {name: "APRA CPS 230 Operational Risk Management", status: "in force 1 Jul 2025", last_checked: 2026-12-24, primary_source: "apra.gov.au"}
+  - {name: "NZ Privacy Amendment Act 2025 - IPP 3A indirect collection notice", status: "in force 1 May 2026", last_checked: 2026-12-24, primary_source: "justice.govt.nz"}
+buyer_norms:
+  - "Partner and distributor-led buying is common for regulated mid-market firms (judgement)."
+  - "Data residency in Australia is a frequent procurement question in finance, health and government (judgement)."
+  - "Australian fiscal year ends 30 June; individual tax return season runs July to October."
+channels: [Dicker Data (ShareFile distributor), Microsoft CSPs and MSPs, AWS Marketplace, CA ANZ, CPA Australia, ALPMA, Law Societies]
+data_residency: "ShareFile-managed storage zone in Sydney is listed in ShareFile docs; confirm availability per plan."
+verticals:
+  - {name: legal, triggers: [AML/CTF Tranche 2, trust account and conveyancing fraud, PMS-embedded portals (LEAP, Smokeball, Actionstep)]}
+  - {name: accounting and tax, triggers: [AML/CTF Tranche 2 CDD records, PE consolidation, tax season peaks]}
+  - {name: financial services, triggers: [CPS 230 material service providers, ransomware reporting]}
+  - {name: healthcare, triggers: [highest OAIC breach counts, privacy reform]}
+communities:
+  subreddits: [auslaw, AusFinance, Accounting, taxpros, sysadmin, msp, newzealand]
+  forums: [ALPMA, CA ANZ community, Whirlpool business IT]
+feeds:
+  - https://news.google.com/rss/search?q=AUSTRAC+tranche+2+accountants+lawyers&hl=en-AU&gl=AU&ceid=AU:en
+  - https://news.google.com/rss/search?q=OAIC+data+breach+law+firm+OR+accounting&hl=en-AU&gl=AU&ceid=AU:en
+  - https://news.google.com/rss/search?q=Privacy+Act+tranche+2&hl=en-AU&gl=AU&ceid=AU:en
+  - https://news.google.com/rss/search?q=accounting+firm+private+equity+Australia&hl=en-AU&gl=AU&ceid=AU:en
+  - https://news.google.com/rss/search?q=client+portal+law+firm+New+Zealand&hl=en-NZ&gl=NZ&ceid=NZ:en
+  - https://www.reddit.com/r/auslaw/search.rss?q=client+portal+OR+secure+file&restrict_sr=1&sort=new&t=year
+  - https://www.reddit.com/r/AusFinance/search.rss?q=accountant+documents+email&restrict_sr=1&sort=new&t=year
+events: [ALPMA Summit, CA ANZ conferences, Australian Legal Technology events, EOFY 30 June, tax season Jul-Oct]

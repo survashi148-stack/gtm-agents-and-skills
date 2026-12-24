@@ -1,0 +1,38 @@
+region: US
+countries: [United States]
+currencies: [USD]
+languages: [en-US]
+regulators:
+  privacy: [FTC, state attorneys general, California Privacy Protection Agency]
+  cyber: [CISA, SEC (public company cyber disclosure)]
+  financial: [SEC, FINRA, NYDFS, state insurance regulators]
+  sector: [IRS, AICPA, state CPA boards, ABA and state bars, HHS OCR (HIPAA)]
+key_instruments:   # all statuses to be re-verified on the first US run
+  - {name: "FTC Safeguards Rule (covers tax preparers and many accounting firms)", status: "in force; breach notice to FTC rule added 2024 - verify", last_checked: "", primary_source: "ftc.gov"}
+  - {name: "IRS Publication 4557 / written information security plan for tax pros", status: "in force - verify", last_checked: "", primary_source: "irs.gov"}
+  - {name: "SEC Regulation S-P amendments (incident response, customer notice)", status: "phased compliance 2025-2026 - verify", last_checked: "", primary_source: "sec.gov"}
+  - {name: "State comprehensive privacy laws", status: "growing count of states - verify current list", last_checked: "", primary_source: "iapp.org state tracker"}
+  - {name: "HIPAA Security Rule update", status: "proposed - verify", last_checked: "", primary_source: "hhs.gov"}
+  - {name: "CMMC programme (defence supply chain)", status: "phased rollout - verify", last_checked: "", primary_source: "dodcio.defense.gov"}
+  - {name: "NYDFS 23 NYCRR 500 amendments", status: "phased - verify", last_checked: "", primary_source: "dfs.ny.gov"}
+buyer_norms:
+  - "Self-serve trials and inside sales dominate SMB; direct field sales in mid-market and enterprise (judgement)."
+  - "Tax season (Jan to mid-April, extensions to October) drives accounting buying cycles."
+channels: [AICPA and state CPA societies, ABA TECHSHOW, Clio and practice-management marketplaces, MSPs, AWS and Microsoft marketplaces]
+data_residency: "US zones listed in ShareFile docs, including HIPAA zones."
+verticals:
+  - {name: accounting and tax, triggers: [tax season, WISP and Safeguards Rule duties, PE roll-ups of CPA firms, staffing shortage]}
+  - {name: legal, triggers: [ABA ethics opinions on tech and AI, client security questionnaires, wire fraud in real estate closings]}
+  - {name: financial services and wealth, triggers: [Reg S-P, RIA consolidation, books-and-records rules]}
+  - {name: healthcare, triggers: [HIPAA updates, OCR enforcement, ransomware]}
+communities:
+  subreddits: [Accounting, taxpros, LawFirm, Lawyertalk, CFP, sysadmin, msp, healthIT]
+  forums: [AccountingWEB US threads, CPA Practice Advisor comments]
+feeds:
+  - https://news.google.com/rss/search?q=CPA+firm+private+equity&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=FTC+Safeguards+Rule+tax+preparers&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=law+firm+data+breach&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=Regulation+S-P+compliance&hl=en-US&gl=US&ceid=US:en
+  - https://www.reddit.com/r/taxpros/search.rss?q=client+portal&restrict_sr=1&sort=new&t=year
+  - https://www.reddit.com/r/LawFirm/search.rss?q=client+portal+OR+file+sharing&restrict_sr=1&sort=new&t=year
+events: [AICPA ENGAGE, ABA TECHSHOW, Legalweek, tax season Jan-Apr, extension deadline Oct 15]

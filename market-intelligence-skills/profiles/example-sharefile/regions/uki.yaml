@@ -1,0 +1,36 @@
+region: UKI
+countries: [United Kingdom, Ireland]
+currencies: [GBP, EUR]
+languages: [en-GB, en-IE]
+regulators:
+  privacy: [ICO (UK), Data Protection Commission (IE)]
+  cyber: [NCSC UK, DSIT, NCSC Ireland]
+  financial: [FCA, PRA, Central Bank of Ireland]
+  sector: [SRA, Law Society of England and Wales, Law Society of Ireland, ICAEW, ACCA, Chartered Accountants Ireland, HMRC, Revenue (IE)]
+key_instruments:
+  - {name: "Data (Use and Access) Act 2025", status: "phased commencement through 2026", last_checked: 2026-07-10, primary_source: "gov.uk"}
+  - {name: "EU-UK adequacy decisions", status: "renewed to 27 Dec 2031", last_checked: 2026-07-10, primary_source: "ico.org.uk"}
+  - {name: "Cyber Security and Resilience Bill", status: "in Parliament as of Jul 2026 - re-check", last_checked: 2026-07-10, primary_source: "bills.parliament.uk/bills/4035"}
+  - {name: "Making Tax Digital for Income Tax", status: "in force 6 Apr 2026 (>£50k); £30k Apr 2027; £20k Apr 2028", last_checked: 2026-07-10, primary_source: "gov.uk / icaew.com"}
+  - {name: "Ireland NIS2 transposition - National Cyber Security Bill", status: "pending - re-check", last_checked: 2026-07-10, primary_source: "ncsc.gov.ie"}
+  - {name: "DORA (Irish financial entities)", status: "in force 17 Jan 2025", last_checked: 2026-07-10, primary_source: "eur-lex"}
+  - {name: "Ireland e-invoicing (Revenue)", status: "phased from Nov 2028 - re-check", last_checked: 2026-07-12, primary_source: "revenue.ie"}
+buyer_norms:
+  - "UK supports direct and inside-sales motions; Ireland is more relationship and association-led (judgement)."
+  - "Microsoft 365 is the default incumbent; position as coexistence, the real incumbent is email (judgement)."
+channels: [Microsoft CSPs and MSPs, IAMCP UK&I, ICAEW, ACCA, Chartered Accountants Ireland, LawtechUK, PIMFA, MTD software vendors]
+data_residency: "Confirm UK storage zone status; ShareFile docs list EU zones in Dublin and Frankfurt."
+verticals:
+  - {name: accounting and tax, triggers: [MTD cadence shift, PE consolidators, AI adoption in mid-tier]}
+  - {name: legal, triggers: [cyber attacks on law firms, ICO fines, payment-diversion fraud]}
+  - {name: financial services, triggers: [FCA operational resilience, DORA in Ireland, wealth consolidation]}
+communities:
+  subreddits: [UKLaw, LawFirm, Accounting, UKPersonalFinance, sysadmin, msp, ireland]
+  forums: [AccountingWEB, Legal Cheek comments (practitioner), Law Society forums]
+feeds:
+  - https://news.google.com/rss/search?q=Cyber+Security+and+Resilience+Bill&hl=en-GB&gl=GB&ceid=GB:en
+  - https://news.google.com/rss/search?q=Making+Tax+Digital+accountants&hl=en-GB&gl=GB&ceid=GB:en
+  - https://news.google.com/rss/search?q=law+firm+cyber+attack+UK&hl=en-GB&gl=GB&ceid=GB:en
+  - https://news.google.com/rss/search?q=NIS2+Ireland+National+Cyber+Security+Bill&hl=en-IE&gl=IE&ceid=IE:en
+  - https://www.reddit.com/r/Accounting/search.rss?q=UK+client+portal&restrict_sr=1&sort=new&t=year
+events: [ICAEW events, Legal Geek, Accountex, MTD threshold dates, UK tax year end 5 April]

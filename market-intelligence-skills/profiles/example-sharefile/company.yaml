@@ -1,0 +1,25 @@
+# Worked example profile. Public information only - nothing internal or confidential.
+# Copy this folder to profiles/<your-company>/ and edit for any other use case.
+subject: Progress ShareFile
+one_liner: >-
+  Client workflow, client collaboration and secure external file-sharing platform
+  (client portals, document requests, e-signature, workflow automation) for
+  document-heavy professional and regulated businesses.
+public_facts:   # re-verified by the agent on every run
+  - "Progress Software completed its acquisition of ShareFile on 31 Oct 2024 (Progress IR)."
+  - "eIDAS-supported advanced and qualified e-signatures launched 25 Mar 2026 (GlobeNewswire)."
+  - "ShareFile Enterprise launched Oct 2026: SCIM with Entra ID, Splunk/Sentinel, native DLP, behaviour analytics (IT Brief Australia)."
+  - "ShareFile-managed storage zones include US, EU (Dublin, Frankfurt) and Australia (Sydney) (ShareFile docs)."
+category_terms: [client portal, secure file sharing, external collaboration, client workflow, document request, e-signature, EFSS, content collaboration]
+verticals: [accounting and tax, legal, financial services and wealth, healthcare]
+competitors:
+  ring1_direct: [Box, Dropbox, Egnyte, Kiteworks, Citrix-era alternatives, FileCloud, Tresorit]
+  ring2_suite: [Microsoft 365 (SharePoint, OneDrive, Teams), Google Workspace, DocuSign, Adobe Acrobat Sign]
+  ring3_vertical: [Thomson Reuters, Wolters Kluwer, iManage, NetDocuments, Clio, Karbon, TaxDome, SmartVault, SuiteFiles, LEAP, Smokeball, Actionstep, IRIS, Sage]
+  ring4_local: [Tresorit, pCloud, Dracoon]
+default_mode: full
+follow:
+  paid_and_analyst: [Gartner (Content Collaboration, Digital Workplace), IDC (EFSS, content services), Forrester, G2 category reports, Crunchbase (competitor funding and M&A)]
+  newsletters_and_trade: [Accountants Daily (AU), Lawyers Weekly (AU), iTnews and IT Brief (AU/NZ), AccountingWEB (UK), Law Society Gazette (UK), Legal IT Insider, Artificial Lawyer, Accounting Today (US), CPA Practice Advisor (US), Above the Law (US)]
+  podcasts_and_linkedin: [add the voices you trust here - the agent searches their public posts and episode pages]
+ignore: [consumer cloud storage news, personal photo backup, gaming]

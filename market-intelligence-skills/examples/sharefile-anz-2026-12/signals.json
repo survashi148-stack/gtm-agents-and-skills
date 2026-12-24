@@ -1,0 +1,414 @@
+[
+  {
+    "id": "aml-ctf-tranche-2",
+    "region": "ANZ",
+    "category": "regulation",
+    "headline": "AML/CTF Tranche 2 in force for lawyers and accountants",
+    "detail": "From 1 Jul 2026 lawyers, accountants, conveyancers, real estate and TCSPs are AUSTRAC reporting entities with CDD and compliance program duties. Count of newly regulated businesses [TO VERIFY].",
+    "date": "2026-07-01",
+    "status": "in-force",
+    "verticals": [
+      "legal",
+      "accounting"
+    ],
+    "implication": "Recurring, auditable collection and retention of client identity documents",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 5,
+      "urgency": 5,
+      "relevance": 5,
+      "evidence": 4,
+      "novelty": 4
+    },
+    "sources": [
+      {
+        "title": "LexisNexis AML/CTF 2026",
+        "url": "https://www.lexisnexis.com/blogs/en-au/insights/austraia-aml-ctf-regime-whats-changed-and-whats-coming-in-2026",
+        "tier": "T2"
+      },
+      {
+        "title": "Crowe Tranche 2",
+        "url": "https://www.crowe.com/au/insights/navigating-austracs-tranche-2-reforms",
+        "tier": "T2"
+      }
+    ],
+    "priority": 5.8
+  },
+  {
+    "id": "sharefile-enterprise-launch",
+    "region": "ANZ",
+    "category": "subject-news",
+    "headline": "ShareFile Enterprise launch with SIEM, DLP and behaviour analytics",
+    "detail": "Oct 2026 launch: SCIM with Entra ID, Splunk and Sentinel, native DLP, UEBA, central security operations view. Covered by IT Brief Australia.",
+    "date": "2026-10-28",
+    "status": "event",
+    "verticals": [
+      "financial services",
+      "legal"
+    ],
+    "implication": "Stronger answers in CPS 230 and security questionnaires",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 4,
+      "urgency": 4,
+      "relevance": 5,
+      "evidence": 4,
+      "novelty": 4
+    },
+    "sources": [
+      {
+        "title": "IT Brief Australia",
+        "url": "https://itbrief.com.au/story/progress-launches-sharefile-enterprise-for-regulated-firms",
+        "tier": "T3"
+      }
+    ],
+    "priority": 5.1
+  },
+  {
+    "id": "oaic-ndb-h1-2026",
+    "region": "ANZ",
+    "category": "government",
+    "headline": "OAIC H1 2026: mega-breaches up from 4 to 11",
+    "detail": "667 notifications Jan-Jun 2026; breaches over 1M people rose from 4 to 11; health 149, financial services 51.",
+    "date": "2026-10-26",
+    "status": "event",
+    "verticals": [
+      "healthcare",
+      "financial services"
+    ],
+    "implication": "Board pressure on data minimisation and secure exchange",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 4,
+      "urgency": 4,
+      "relevance": 4,
+      "evidence": 5,
+      "novelty": 4
+    },
+    "sources": [
+      {
+        "title": "OAIC media release",
+        "url": "https://www.oaic.gov.au/news/media-centre/large-scale-data-breaches-on-the-rise,-latest-oaic-statistics-reveal",
+        "tier": "T1"
+      }
+    ],
+    "priority": 5.0
+  },
+  {
+    "id": "privacy-tranche-2-draft",
+    "region": "ANZ",
+    "category": "regulation",
+    "headline": "Privacy Act Tranche 2 exposure draft",
+    "detail": "Draft released 31 Aug 2026: fair and reasonable test, stronger APP 11, 72-hour breach notice, controller and processor. Consultation closed 18 Sep 2026; no start date.",
+    "date": "2026-08-31",
+    "status": "proposed",
+    "verticals": [
+      "legal",
+      "accounting",
+      "financial services",
+      "healthcare"
+    ],
+    "implication": "Retention discipline and supplier contract renegotiation",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 5,
+      "urgency": 2,
+      "relevance": 4,
+      "evidence": 4,
+      "novelty": 4
+    },
+    "sources": [
+      {
+        "title": "MinterEllison",
+        "url": "https://www.minterellison.com/insights/2026/09/draft-tranche-2-privacy-reforms-what-they-mean-for-businesses",
+        "tier": "T2"
+      },
+      {
+        "title": "HSF Kramer",
+        "url": "https://www.hsfkramer.com/en_US/insights/2026-09/the-draft-tranche-2-privacy-act-reforms-whats-there-whats-new-and-whats-missing",
+        "tier": "T2"
+      }
+    ],
+    "priority": 4.6
+  },
+  {
+    "id": "apra-cps-230",
+    "region": "ANZ",
+    "category": "regulation",
+    "headline": "APRA CPS 230 material service provider duties",
+    "detail": "In force 1 Jul 2025 for banks, insurers and super funds; requires managing material service provider risk and listing them for APRA.",
+    "date": "2025-07-01",
+    "status": "in-force",
+    "verticals": [
+      "financial services"
+    ],
+    "implication": "Vendor due diligence on document-exchange providers",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 4,
+      "urgency": 4,
+      "relevance": 4,
+      "evidence": 5,
+      "novelty": 3
+    },
+    "sources": [
+      {
+        "title": "APRA",
+        "url": "https://www.apra.gov.au/news-and-publications/apras-new-prudential-standard-operational-risk-management-comes-force",
+        "tier": "T1"
+      }
+    ],
+    "priority": 4.2
+  },
+  {
+    "id": "grant-thornton-au-pe",
+    "region": "ANZ",
+    "category": "vertical-demand",
+    "headline": "Grant Thornton Australia joins PE-backed platform",
+    "detail": "Partners approved joining New Mountain Capital-backed Grant Thornton Advisors (Aug 2026); AFR valued the deal at over $800M.",
+    "date": "2026-08-04",
+    "status": "event",
+    "verticals": [
+      "accounting"
+    ],
+    "implication": "Consolidators standardise tech stacks across offices",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 3,
+      "urgency": 3,
+      "relevance": 4,
+      "evidence": 4,
+      "novelty": 4
+    },
+    "sources": [
+      {
+        "title": "Consultancy.com.au",
+        "url": "https://www.consultancy.com.au/news/amp/12400/grant-thornton-partners-approve-move-to-private-equity-backed-global-platform",
+        "tier": "T3"
+      }
+    ],
+    "priority": 4.1
+  },
+  {
+    "id": "sharefile-sydney-zone",
+    "region": "ANZ",
+    "category": "subject-news",
+    "headline": "Sydney storage zone listed",
+    "detail": "ShareFile docs list a ShareFile-managed Australia (Sydney) zone; support enables it and data migrates manually. Plan availability [TO VERIFY].",
+    "date": "2026-12-23",
+    "status": "trend",
+    "verticals": [
+      "financial services",
+      "healthcare",
+      "legal",
+      "accounting"
+    ],
+    "implication": "Removes a residency objection where available",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 4,
+      "urgency": 3,
+      "relevance": 5,
+      "evidence": 4,
+      "novelty": 3
+    },
+    "sources": [
+      {
+        "title": "ShareFile docs",
+        "url": "https://docs.sharefile.com/en-us/sharefile/learn-more/sharefile-managed-storage-zones",
+        "tier": "T1"
+      }
+    ],
+    "priority": 4.0
+  },
+  {
+    "id": "legal-pms-portals",
+    "region": "ANZ",
+    "category": "competitor",
+    "headline": "Practice-management portals in AU legal",
+    "detail": "LEAP LawConnect, Smokeball Communicate, Actionstep and Clio offer built-in client portals; Actionstep-iManage integration [TO VERIFY].",
+    "date": "2026-06-22",
+    "status": "trend",
+    "verticals": [
+      "legal"
+    ],
+    "implication": "'Already included' objection; position as coexistence",
+    "direction": "headwind",
+    "scores": {
+      "impact": 4,
+      "urgency": 3,
+      "relevance": 5,
+      "evidence": 3,
+      "novelty": 3
+    },
+    "sources": [
+      {
+        "title": "LEAP LawConnect",
+        "url": "https://www.leap.com.au/lawconnect",
+        "tier": "T5"
+      },
+      {
+        "title": "Smokeball Communicate",
+        "url": "https://www.smokeball.com.au/blog/smokeball-communicate-secure-file-sharing-and-messaging-securely-connecting-lawyers-and-conveyancers-with-their-clients",
+        "tier": "T5"
+      }
+    ],
+    "priority": 3.8
+  },
+  {
+    "id": "ransomware-payment-reporting",
+    "region": "ANZ",
+    "category": "regulation",
+    "headline": "Ransomware payment reporting over A$3M turnover",
+    "detail": "Since 30 May 2025, businesses over A$3M turnover must report ransomware payments within 72 hours; no grace period.",
+    "date": "2025-05-30",
+    "status": "in-force",
+    "verticals": [
+      "legal",
+      "accounting",
+      "financial services",
+      "healthcare"
+    ],
+    "implication": "Cyber controls on the board agenda in mid-sized firms",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 3,
+      "urgency": 4,
+      "relevance": 3,
+      "evidence": 5,
+      "novelty": 2
+    },
+    "sources": [
+      {
+        "title": "MinterEllison",
+        "url": "https://www.minterellison.com/insights/2025/06/mandatory-ransomware-payment-reporting-obligations-in-force",
+        "tier": "T2"
+      }
+    ],
+    "priority": 3.6
+  },
+  {
+    "id": "nz-ipp3a",
+    "region": "ANZ",
+    "category": "regulation",
+    "headline": "NZ IPP 3A in force",
+    "detail": "From 1 May 2026, NZ agencies must notify people when collecting their information indirectly; prompted by EU adequacy review.",
+    "date": "2026-05-01",
+    "status": "in-force",
+    "verticals": [
+      "legal",
+      "accounting"
+    ],
+    "implication": "Advisers receiving client data from third parties need notice and records",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 3,
+      "urgency": 4,
+      "relevance": 3,
+      "evidence": 5,
+      "novelty": 2
+    },
+    "sources": [
+      {
+        "title": "NZ Ministry of Justice",
+        "url": "https://www.justice.govt.nz/about/news-and-media/news/new-privacy-information-principle-in/",
+        "tier": "T1"
+      }
+    ],
+    "priority": 3.6
+  },
+  {
+    "id": "vertical-portal-content-race",
+    "region": "ANZ",
+    "category": "competitor",
+    "headline": "Accounting vendors push client-portal and Tranche 2 content",
+    "detail": "Wolters Kluwer, TaxDome and SuiteFiles publish ANZ client-portal content; Wolters Kluwer has Tranche 2 guides for accountants and family lawyers.",
+    "date": "2026-07-23",
+    "status": "trend",
+    "verticals": [
+      "accounting",
+      "legal"
+    ],
+    "implication": "Content race for Tranche 2 readiness has started",
+    "direction": "headwind",
+    "scores": {
+      "impact": 3,
+      "urgency": 3,
+      "relevance": 4,
+      "evidence": 3,
+      "novelty": 3
+    },
+    "sources": [
+      {
+        "title": "Wolters Kluwer AML for accounting firms",
+        "url": "https://www.wolterskluwer.com/en-au/expert-insights/aml-overview-accounting-firms",
+        "tier": "T2"
+      },
+      {
+        "title": "TaxDome AU",
+        "url": "https://taxdome.com/en-au/secure-file-sharing",
+        "tier": "T5"
+      }
+    ],
+    "priority": 3.2
+  },
+  {
+    "id": "legal-market-fragmentation",
+    "region": "ANZ",
+    "category": "analyst",
+    "headline": "84% of AU private law practices are sole practices",
+    "detail": "16,514 private law practices (Oct 2022); 84% sole practices, 9% with 2-4 principals. Refresh with 2024 profile.",
+    "date": "2023-05-05",
+    "status": "trend",
+    "verticals": [
+      "legal"
+    ],
+    "implication": "Favours partner, marketplace and self-serve motion",
+    "direction": "neutral",
+    "scores": {
+      "impact": 3,
+      "urgency": 2,
+      "relevance": 4,
+      "evidence": 4,
+      "novelty": 2
+    },
+    "sources": [
+      {
+        "title": "Lawyers Weekly",
+        "url": "https://www.lawyersweekly.com.au/biglaw/37255-australian-legal-profession-over-90k-strong",
+        "tier": "T3"
+      }
+    ],
+    "priority": 3.2
+  },
+  {
+    "id": "dicker-data-distribution",
+    "region": "ANZ",
+    "category": "subject-news",
+    "headline": "Dicker Data lists ShareFile distribution in NZ",
+    "detail": "Dicker Data NZ lists Progress ShareFile as a distributed vendor; AU terms [TO VERIFY].",
+    "date": "2026-12-24",
+    "status": "trend",
+    "verticals": [
+      "accounting",
+      "legal"
+    ],
+    "implication": "Existing distributor route for a partner-led motion",
+    "direction": "tailwind",
+    "scores": {
+      "impact": 3,
+      "urgency": 2,
+      "relevance": 4,
+      "evidence": 3,
+      "novelty": 2
+    },
+    "sources": [
+      {
+        "title": "Dicker Data NZ",
+        "url": "https://www.dickerdata.co.nz/our-vendors-dicker-data/progress-sharefile-distributor",
+        "tier": "T5"
+      }
+    ],
+    "priority": 3.0
+  }
+]
