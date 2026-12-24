@@ -80,7 +80,7 @@ In force from 1 May 2026, IPP 3A requires agencies to tell people when their per
 ## 6. Vertical demand signals
 
 ### Legal
-Tranche 2 adds AML duties to firms that already handle trust money and conveyancing. The incumbents are local and portal-equipped: LEAP (LawConnect), Smokeball (Communicate) and Actionstep, plus Clio ([LEAP LawConnect](https://www.leap.com.au/lawconnect); [Smokeball Communicate](https://www.smokeball.com.au/blog/smokeball-communicate-secure-file-sharing-and-messaging-securely-connecting-lawyers-and-conveyancers-with-their-clients); [Clio AU client portal](https://www.clio.com/au/features/client-portal/)) [TO VERIFY: product details not re-read in this run]. Your June research found Actionstep added a native iManage integration in April 2026 covering Australia and New Zealand [TO VERIFY].
+Tranche 2 adds AML duties to firms that already handle trust money and conveyancing. The incumbents are local and portal-equipped: LEAP (LawConnect), Smokeball (Communicate) and Actionstep, plus Clio ([LEAP LawConnect](https://www.leap.com.au/lawconnect); [Smokeball Communicate](https://www.smokeball.com.au/blog/smokeball-communicate-secure-file-sharing-and-messaging-securely-connecting-lawyers-and-conveyancers-with-their-clients); [Clio AU client portal](https://www.clio.com/au/features/client-portal/)) [TO VERIFY: product details not re-read in this run].
 
 *Implication:* legal is a coexistence play. ShareFile's wedge is firms that need governed external exchange beyond what their practice-management portal does (large files, non-matter work, other professionals, cross-border clients), and mid-size firms on iManage or NetDocuments.
 
@@ -111,7 +111,7 @@ What trade and vendor sources show in the meantime: vendors across the vertical 
 |---|---|---|---|---|
 | 3 Vertical (legal) | LEAP, Smokeball, Actionstep, Clio | Built-in client portals; Actionstep-iManage integration [TO VERIFY] | 2026 | "Already included" objection in small firms; coexist, don't replace |
 | 3 Vertical (accounting) | Wolters Kluwer, TaxDome, SuiteFiles, Karbon | Client-portal and Tranche 2 content aimed at AU practices | 2025-26 | Content race on Tranche 2 readiness has started |
-| 3 Vertical (DMS) | iManage (with OIA as lead APAC partner), NetDocuments | iManage strong in mid and large AU firms such as RSM Australia (from your June research) [TO VERIFY] | - | Integration story for firms that keep a DMS |
+| 3 Vertical (DMS) | iManage (with OIA as lead APAC partner), NetDocuments | iManage presence in mid and large AU firms [TO VERIFY] | - | Integration story for firms that keep a DMS |
 | 2 Suite | Microsoft 365, Google Workspace, DocuSign | Default incumbent | - | Coexistence with Microsoft; the real incumbent is email |
 | 1 Direct | Box, Dropbox, Egnyte, Kiteworks | Local data-centre claims to check [TO VERIFY] | - | Win on client workflow, portals and governed external sharing |
 
