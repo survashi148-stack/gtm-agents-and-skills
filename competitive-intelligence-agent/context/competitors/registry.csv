@@ -1,0 +1,16 @@
+slug,name,relationship,scope,vertical,ring,category,overlap,US,UKI,ANZ,tier,in_landscape_doc,checked
+halcyra-cloud,Halcyra Cloud,direct,horizontal,,1,content-collaboration,SFS ES CP WF,yes,yes,yes,1,True,2026-12-25
+pebbleshare,Pebbleshare,direct,horizontal,,1,content-collaboration,SFS FR ES VDR,yes,yes,yes,1,True,2026-12-25
+vaultmere,Vaultmere,direct,horizontal,,1,mft-secure-email,SFS FR WF MFT,yes,partial,yes,1,True,2026-12-25
+fernway-portal,Fernway Portal,direct,horizontal,,4,client-portal,CP SFS VDR,partial,yes,unknown,2,True,2026-12-25
+tallowtax,Tallowtax,direct,vertical,accounting,3,practice-management,CP FR ES WF,yes,yes,yes,1,True,2026-12-25
+marrowby-practice,Marrowby Practice,direct,vertical,accounting,3,practice-management,CP FR ES WF,no,yes,partial,1,True,2026-12-25
+kowhai-files,Kowhai Files,direct,vertical,accounting,4,dms,CP FR ES SFS,partial,partial,yes,1,True,2026-12-25
+granite-rooms,Granite Rooms,direct,horizontal,,1,data-room,VDR,yes,yes,yes,2,True,2026-12-25
+inkwise-sign,Inkwise Sign,indirect,horizontal,,2,e-signature,ES WF,yes,yes,yes,1,True,2026-12-25
+orbitsuite,Orbitsuite,indirect,horizontal,,2,suite,SFS ES,yes,yes,yes,2,True,2026-12-25
+quillery-legal,Quillery Legal,indirect,vertical,legal,3,practice-management,CP SFS,yes,yes,yes,2,True,2026-12-25
+saltmarsh-hr,Saltmarsh HR,indirect,vertical,hr,3,practice-management,SFS ES,no,yes,no,3,True,2026-12-25
+wattlebooks,Wattlebooks,complementary,horizontal,,ecosystem,accounting-platform,WF,yes,yes,yes,2,True,2026-12-25
+fennick-id,Fennick ID,complementary,horizontal,,ecosystem,identity-aml,,no,yes,yes,3,True,2026-12-25
+the-ecosystem-suite,The ecosystem suite,complementary,horizontal,,ecosystem,suite,,yes,yes,yes,2,True,2026-12-25

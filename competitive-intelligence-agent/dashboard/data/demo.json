@@ -1,0 +1,1060 @@
+{
+ "product": "Lumen Files",
+ "fictional": true,
+ "read": "Fictional snapshot",
+ "players": [
+  {
+   "slug": "halcyra-cloud",
+   "name": "Halcyra Cloud",
+   "relationship": "direct",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": 1,
+   "category": "content-collaboration",
+   "regions": {
+    "us": "yes",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 1,
+   "trend": "up",
+   "one_liner": "Horizontal content cloud with bundled e-signature and AI agents.",
+   "overlap": [
+    "SFS",
+    "ES",
+    "CP",
+    "WF"
+   ],
+   "inputs": {
+    "overlap": 0.79,
+    "region": 1.0,
+    "momentum": 1.0,
+    "reach": 0.91
+   },
+   "announcements": 9,
+   "domain_rating": 91,
+   "found": 4,
+   "score": 4.7,
+   "level": "High",
+   "region_scores": {
+    "us": 4.7,
+    "uki": 4.7,
+    "anz": 4.7
+   },
+   "wf": {
+    "Client portal": 0.5,
+    "Document requests": 1,
+    "Native e-signature": 1,
+    "Workflow automation": 1,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 1,
+    "Government authorisation": 1,
+    "Local data in US, UK and AU": 1,
+    "Single sign-on": 1,
+    "Admin audit log": 1
+   },
+   "caps": {
+    "Secure file sharing": 1,
+    "Client portal": 0.5,
+    "Document requests": 1,
+    "E-signature": 1,
+    "Workflow automation": 1,
+    "Data room": 0,
+    "Enterprise governance": 1
+   },
+   "pos_x": 7.0,
+   "pos_y": 10.0,
+   "rank": 1
+  },
+  {
+   "slug": "pebbleshare",
+   "name": "Pebbleshare",
+   "relationship": "direct",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": 1,
+   "category": "content-collaboration",
+   "regions": {
+    "us": "yes",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 1,
+   "trend": "steady",
+   "one_liner": "SMB file sharing with tracked links, data rooms and e-signature.",
+   "overlap": [
+    "SFS",
+    "FR",
+    "ES",
+    "VDR"
+   ],
+   "inputs": {
+    "overlap": 0.79,
+    "region": 1.0,
+    "momentum": 0.78,
+    "reach": 0.93
+   },
+   "announcements": 7,
+   "domain_rating": 93,
+   "found": 4,
+   "score": 4.49,
+   "level": "High",
+   "region_scores": {
+    "us": 4.5,
+    "uki": 4.5,
+    "anz": 4.5
+   },
+   "wf": {
+    "Client portal": 0.5,
+    "Document requests": 1,
+    "Native e-signature": 1,
+    "Workflow automation": 0.5,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 1,
+    "Government authorisation": 0,
+    "Local data in US, UK and AU": 1,
+    "Single sign-on": 1,
+    "Admin audit log": 0.5
+   },
+   "caps": {
+    "Secure file sharing": 1,
+    "Client portal": 0.5,
+    "Document requests": 1,
+    "E-signature": 1,
+    "Workflow automation": 0.5,
+    "Data room": 1,
+    "Enterprise governance": 0.5
+   },
+   "pos_x": 6.0,
+   "pos_y": 7.5,
+   "rank": 2
+  },
+  {
+   "slug": "vaultmere",
+   "name": "Vaultmere",
+   "relationship": "direct",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": 1,
+   "category": "mft-secure-email",
+   "regions": {
+    "us": "yes",
+    "uki": "partial",
+    "anz": "yes"
+   },
+   "tier": 1,
+   "trend": "up",
+   "one_liner": "Security-first secure exchange, forms and file transfer for regulated buyers.",
+   "overlap": [
+    "SFS",
+    "FR",
+    "WF",
+    "MFT"
+   ],
+   "inputs": {
+    "overlap": 0.57,
+    "region": 0.83,
+    "momentum": 0.56,
+    "reach": 0.62
+   },
+   "announcements": 5,
+   "domain_rating": 62,
+   "found": 4,
+   "score": 3.58,
+   "level": "Elevated",
+   "region_scores": {
+    "us": 3.7,
+    "uki": 3.2,
+    "anz": 3.7
+   },
+   "wf": {
+    "Client portal": 0,
+    "Document requests": 1,
+    "Native e-signature": 0,
+    "Workflow automation": 0.5,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 1,
+    "Government authorisation": 1,
+    "Local data in US, UK and AU": 0.5,
+    "Single sign-on": 1,
+    "Admin audit log": 1
+   },
+   "caps": {
+    "Secure file sharing": 1,
+    "Client portal": 0,
+    "Document requests": 1,
+    "E-signature": 0,
+    "Workflow automation": 1,
+    "Data room": 0,
+    "Enterprise governance": 1
+   },
+   "pos_x": 3.0,
+   "pos_y": 9.2,
+   "rank": 5
+  },
+  {
+   "slug": "fernway-portal",
+   "name": "Fernway Portal",
+   "relationship": "direct",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": 4,
+   "category": "client-portal",
+   "regions": {
+    "us": "partial",
+    "uki": "yes",
+    "anz": "unknown"
+   },
+   "tier": 2,
+   "trend": "steady",
+   "one_liner": "White-label client portal and data room, strong in UK public sector.",
+   "overlap": [
+    "CP",
+    "SFS",
+    "VDR"
+   ],
+   "inputs": {
+    "overlap": 0.79,
+    "region": 0.5,
+    "momentum": null,
+    "reach": 0.48
+   },
+   "announcements": null,
+   "domain_rating": 48,
+   "found": 3,
+   "score": 3.35,
+   "level": "Elevated",
+   "region_scores": {
+    "us": 3.4,
+    "uki": 4.0,
+    "anz": 2.7
+   },
+   "wf": {
+    "Client portal": 1,
+    "Document requests": 1,
+    "Native e-signature": 0.5,
+    "Workflow automation": 1,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 0,
+    "Government authorisation": 1,
+    "Local data in US, UK and AU": 0.5,
+    "Single sign-on": 1,
+    "Admin audit log": 1
+   },
+   "caps": {
+    "Secure file sharing": 1,
+    "Client portal": 1,
+    "Document requests": 1,
+    "E-signature": 0.5,
+    "Workflow automation": 1,
+    "Data room": 1,
+    "Enterprise governance": 0
+   },
+   "pos_x": 7.0,
+   "pos_y": 7.5,
+   "rank": 12
+  },
+  {
+   "slug": "tallowtax",
+   "name": "Tallowtax",
+   "relationship": "direct",
+   "scope": "vertical",
+   "vertical": "accounting",
+   "ring": 3,
+   "category": "practice-management",
+   "regions": {
+    "us": "yes",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 1,
+   "trend": "up",
+   "one_liner": "Accounting practice suite with bundled portal, requests and unlimited e-signature.",
+   "overlap": [
+    "CP",
+    "FR",
+    "ES",
+    "WF"
+   ],
+   "inputs": {
+    "overlap": 0.64,
+    "region": 1.0,
+    "momentum": 0.89,
+    "reach": 0.71
+   },
+   "announcements": 8,
+   "domain_rating": 71,
+   "found": 4,
+   "score": 4.24,
+   "level": "High",
+   "region_scores": {
+    "us": 4.2,
+    "uki": 4.2,
+    "anz": 4.2
+   },
+   "wf": {
+    "Client portal": 1,
+    "Document requests": 1,
+    "Native e-signature": 1,
+    "Workflow automation": 1,
+    "Client payments": 1
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 0,
+    "Government authorisation": 0,
+    "Local data in US, UK and AU": 0.5,
+    "Single sign-on": 1,
+    "Admin audit log": 0.5
+   },
+   "caps": {
+    "Secure file sharing": 0.5,
+    "Client portal": 1,
+    "Document requests": 1,
+    "E-signature": 1,
+    "Workflow automation": 1,
+    "Data room": 0,
+    "Enterprise governance": 0
+   },
+   "pos_x": 10.0,
+   "pos_y": 5.0,
+   "rank": 3
+  },
+  {
+   "slug": "marrowby-practice",
+   "name": "Marrowby Practice",
+   "relationship": "direct",
+   "scope": "vertical",
+   "vertical": "accounting",
+   "ring": 3,
+   "category": "practice-management",
+   "regions": {
+    "us": "no",
+    "uki": "yes",
+    "anz": "partial"
+   },
+   "tier": 1,
+   "trend": "steady",
+   "one_liner": "UK and Ireland practice management with a branded portal and e-signature.",
+   "overlap": [
+    "CP",
+    "FR",
+    "ES",
+    "WF"
+   ],
+   "inputs": {
+    "overlap": 0.64,
+    "region": 0.5,
+    "momentum": 0.44,
+    "reach": 0.44
+   },
+   "announcements": 4,
+   "domain_rating": 44,
+   "found": 4,
+   "score": 3.03,
+   "level": "Guarded",
+   "region_scores": {
+    "us": 2.5,
+    "uki": 3.5,
+    "anz": 3.0
+   },
+   "wf": {
+    "Client portal": 1,
+    "Document requests": 1,
+    "Native e-signature": 1,
+    "Workflow automation": 1,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 0,
+    "Government authorisation": 0,
+    "Local data in US, UK and AU": 0.5,
+    "Single sign-on": 0.5,
+    "Admin audit log": 0
+   },
+   "caps": {
+    "Secure file sharing": 0.5,
+    "Client portal": 1,
+    "Document requests": 1,
+    "E-signature": 1,
+    "Workflow automation": 1,
+    "Data room": 0,
+    "Enterprise governance": 0
+   },
+   "pos_x": 8.0,
+   "pos_y": 3.3,
+   "rank": 9
+  },
+  {
+   "slug": "kowhai-files",
+   "name": "Kowhai Files",
+   "relationship": "direct",
+   "scope": "vertical",
+   "vertical": "accounting",
+   "ring": 4,
+   "category": "dms",
+   "regions": {
+    "us": "partial",
+    "uki": "partial",
+    "anz": "yes"
+   },
+   "tier": 1,
+   "trend": "up",
+   "one_liner": "Document management built on the ecosystem suite, with a portal and e-signature.",
+   "overlap": [
+    "CP",
+    "FR",
+    "ES",
+    "SFS"
+   ],
+   "inputs": {
+    "overlap": 0.64,
+    "region": 0.67,
+    "momentum": 0.67,
+    "reach": 0.39
+   },
+   "announcements": 6,
+   "domain_rating": 39,
+   "found": 4,
+   "score": 3.37,
+   "level": "Elevated",
+   "region_scores": {
+    "us": 3.2,
+    "uki": 3.2,
+    "anz": 3.7
+   },
+   "wf": {
+    "Client portal": 0.5,
+    "Document requests": 1,
+    "Native e-signature": 1,
+    "Workflow automation": 0.5,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 0,
+    "Government authorisation": 0,
+    "Local data in US, UK and AU": 0.5,
+    "Single sign-on": 1,
+    "Admin audit log": 0.5
+   },
+   "caps": {
+    "Secure file sharing": 1,
+    "Client portal": 1,
+    "Document requests": 1,
+    "E-signature": 1,
+    "Workflow automation": 0.5,
+    "Data room": 0,
+    "Enterprise governance": 0
+   },
+   "pos_x": 6.0,
+   "pos_y": 5.0,
+   "rank": 7
+  },
+  {
+   "slug": "granite-rooms",
+   "name": "Granite Rooms",
+   "relationship": "direct",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": 1,
+   "category": "data-room",
+   "regions": {
+    "us": "yes",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 2,
+   "trend": "steady",
+   "one_liner": "Virtual data room for M&A and audits, with AI redaction. Direct for the data-room use case only.",
+   "overlap": [
+    "VDR"
+   ],
+   "inputs": {
+    "overlap": 0.43,
+    "region": 1.0,
+    "momentum": 0.33,
+    "reach": 0.58
+   },
+   "announcements": 3,
+   "domain_rating": 58,
+   "found": 4,
+   "score": 3.34,
+   "level": "Elevated",
+   "region_scores": {
+    "us": 3.3,
+    "uki": 3.3,
+    "anz": 3.3
+   },
+   "wf": {
+    "Client portal": 0,
+    "Document requests": 0.5,
+    "Native e-signature": 0,
+    "Workflow automation": 0,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 1,
+    "Government authorisation": 0,
+    "Local data in US, UK and AU": 0.5,
+    "Single sign-on": 1,
+    "Admin audit log": 1
+   },
+   "caps": {
+    "Secure file sharing": 0.5,
+    "Client portal": 0,
+    "Document requests": 0,
+    "E-signature": 0.5,
+    "Workflow automation": 0,
+    "Data room": 1,
+    "Enterprise governance": 1
+   },
+   "pos_x": 1.0,
+   "pos_y": 7.5,
+   "rank": 8
+  },
+  {
+   "slug": "inkwise-sign",
+   "name": "Inkwise Sign",
+   "relationship": "indirect",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": 2,
+   "category": "e-signature",
+   "regions": {
+    "us": "yes",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 1,
+   "trend": "steady",
+   "one_liner": "E-signature and agreement workflows; also integrated by many portals.",
+   "overlap": [
+    "ES",
+    "WF"
+   ],
+   "inputs": {
+    "overlap": 0.29,
+    "region": 1.0,
+    "momentum": 0.67,
+    "reach": 0.88
+   },
+   "announcements": 6,
+   "domain_rating": 88,
+   "found": 4,
+   "score": 3.83,
+   "level": "Elevated",
+   "region_scores": {
+    "us": 3.8,
+    "uki": 3.8,
+    "anz": 3.8
+   },
+   "wf": {
+    "Client portal": 0,
+    "Document requests": 0,
+    "Native e-signature": 1,
+    "Workflow automation": 0.5,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 1,
+    "Government authorisation": 0,
+    "Local data in US, UK and AU": 1,
+    "Single sign-on": 1,
+    "Admin audit log": 1
+   },
+   "caps": {
+    "Secure file sharing": 0,
+    "Client portal": 0,
+    "Document requests": 0,
+    "E-signature": 1,
+    "Workflow automation": 0.5,
+    "Data room": 0,
+    "Enterprise governance": 0.5
+   },
+   "pos_x": 3.0,
+   "pos_y": 8.3,
+   "rank": 4
+  },
+  {
+   "slug": "orbitsuite",
+   "name": "Orbitsuite",
+   "relationship": "indirect",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": 2,
+   "category": "suite",
+   "regions": {
+    "us": "yes",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 2,
+   "trend": "steady",
+   "one_liner": "Productivity suite with built-in sharing; a \"good enough\" substitute.",
+   "overlap": [
+    "SFS",
+    "ES"
+   ],
+   "inputs": {
+    "overlap": 0.43,
+    "region": 1.0,
+    "momentum": null,
+    "reach": 0.95
+   },
+   "announcements": null,
+   "domain_rating": 95,
+   "found": 3,
+   "score": 4.17,
+   "level": "High",
+   "region_scores": {
+    "us": 4.2,
+    "uki": 4.2,
+    "anz": 4.2
+   },
+   "wf": {
+    "Client portal": 0,
+    "Document requests": 0.5,
+    "Native e-signature": 0.5,
+    "Workflow automation": 0.5,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 1,
+    "Government authorisation": 0.5,
+    "Local data in US, UK and AU": 0.5,
+    "Single sign-on": 1,
+    "Admin audit log": 1
+   },
+   "caps": {
+    "Secure file sharing": 1,
+    "Client portal": 0,
+    "Document requests": 0.5,
+    "E-signature": 0.5,
+    "Workflow automation": 0.5,
+    "Data room": 0,
+    "Enterprise governance": 0.5
+   },
+   "pos_x": 3.0,
+   "pos_y": 8.3,
+   "rank": 11
+  },
+  {
+   "slug": "quillery-legal",
+   "name": "Quillery Legal",
+   "relationship": "indirect",
+   "scope": "vertical",
+   "vertical": "legal",
+   "ring": 3,
+   "category": "practice-management",
+   "regions": {
+    "us": "yes",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 2,
+   "trend": "up",
+   "one_liner": "Legal practice management with an included client portal.",
+   "overlap": [
+    "CP",
+    "SFS"
+   ],
+   "inputs": {
+    "overlap": 0.43,
+    "region": 1.0,
+    "momentum": 0.56,
+    "reach": 0.52
+   },
+   "announcements": 5,
+   "domain_rating": 52,
+   "found": 4,
+   "score": 3.5,
+   "level": "Elevated",
+   "region_scores": {
+    "us": 3.5,
+    "uki": 3.5,
+    "anz": 3.5
+   },
+   "wf": {
+    "Client portal": 1,
+    "Document requests": 0.5,
+    "Native e-signature": 0.5,
+    "Workflow automation": 0.5,
+    "Client payments": 1
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 0,
+    "Government authorisation": 0,
+    "Local data in US, UK and AU": 0.5,
+    "Single sign-on": 1,
+    "Admin audit log": 0
+   },
+   "caps": {
+    "Secure file sharing": 0.5,
+    "Client portal": 1,
+    "Document requests": 0.5,
+    "E-signature": 0.5,
+    "Workflow automation": 0.5,
+    "Data room": 0,
+    "Enterprise governance": 0
+   },
+   "pos_x": 7.0,
+   "pos_y": 4.2,
+   "rank": 6
+  },
+  {
+   "slug": "saltmarsh-hr",
+   "name": "Saltmarsh HR",
+   "relationship": "indirect",
+   "scope": "vertical",
+   "vertical": "hr",
+   "ring": 3,
+   "category": "practice-management",
+   "regions": {
+    "us": "no",
+    "uki": "yes",
+    "anz": "no"
+   },
+   "tier": 3,
+   "trend": "steady",
+   "one_liner": "SMB HR with employee document storage and e-signed policies.",
+   "overlap": [
+    "SFS",
+    "ES"
+   ],
+   "inputs": {
+    "overlap": 0.36,
+    "region": 0.33,
+    "momentum": 0.22,
+    "reach": 0.35
+   },
+   "announcements": 2,
+   "domain_rating": 35,
+   "found": 4,
+   "score": 2.26,
+   "level": "Low",
+   "region_scores": {
+    "us": 1.9,
+    "uki": 2.9,
+    "anz": 1.9
+   },
+   "wf": {
+    "Client portal": 0.5,
+    "Document requests": 0,
+    "Native e-signature": 1,
+    "Workflow automation": 0.5,
+    "Client payments": 0
+   },
+   "gov": {
+    "SOC 2 report": 1,
+    "ISO 27001": 0,
+    "Government authorisation": 0,
+    "Local data in US, UK and AU": 0.5,
+    "Single sign-on": 1,
+    "Admin audit log": 0
+   },
+   "caps": {
+    "Secure file sharing": 0.5,
+    "Client portal": 0.5,
+    "Document requests": 0,
+    "E-signature": 1,
+    "Workflow automation": 0.5,
+    "Data room": 0,
+    "Enterprise governance": 0
+   },
+   "pos_x": 4.0,
+   "pos_y": 4.2,
+   "rank": 10
+  },
+  {
+   "slug": "wattlebooks",
+   "name": "Wattlebooks",
+   "relationship": "complementary",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": "ecosystem",
+   "category": "accounting-platform",
+   "regions": {
+    "us": "yes",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 2,
+   "trend": "steady",
+   "one_liner": "Accounting platform the product integrates with; an app-store channel to accountants.",
+   "overlap": [
+    "WF"
+   ]
+  },
+  {
+   "slug": "fennick-id",
+   "name": "Fennick ID",
+   "relationship": "complementary",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": "ecosystem",
+   "category": "identity-aml",
+   "regions": {
+    "us": "no",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 3,
+   "trend": "steady",
+   "one_liner": "Identity and AML checks at client onboarding; a natural integration partner.",
+   "overlap": []
+  },
+  {
+   "slug": "the-ecosystem-suite",
+   "name": "The ecosystem suite",
+   "relationship": "complementary",
+   "scope": "horizontal",
+   "vertical": null,
+   "ring": "ecosystem",
+   "category": "suite",
+   "regions": {
+    "us": "yes",
+    "uki": "yes",
+    "anz": "yes"
+   },
+   "tier": 2,
+   "trend": "steady",
+   "one_liner": "The productivity platform the product extends. Never treated as a competitor.",
+   "overlap": []
+  }
+ ],
+ "signals": [
+  {
+   "at": "2026-12-21 09:00",
+   "slug": "tallowtax",
+   "player": "Tallowtax",
+   "tab": "Releases",
+   "region": "ANZ",
+   "headline": "Tallowtax adds AU tax-season request templates",
+   "impact": 4,
+   "source": "Example source (fictional), 2026-12-21"
+  },
+  {
+   "at": "2026-12-21 13:00",
+   "slug": "halcyra-cloud",
+   "player": "Halcyra Cloud",
+   "tab": "News and announcements",
+   "region": "US",
+   "headline": "Halcyra Cloud announces agent builder for content workflows",
+   "impact": 3,
+   "source": "Example source (fictional), 2026-12-21"
+  },
+  {
+   "at": "2026-12-21 16:00",
+   "slug": "kowhai-files",
+   "player": "Kowhai Files",
+   "tab": "Pricing and partners",
+   "region": "ANZ",
+   "headline": "Kowhai Files listed on the Wattlebooks app store with a 30-day trial",
+   "impact": 3,
+   "source": "Example source (fictional), 2026-12-21"
+  },
+  {
+   "at": "2026-12-22 08:00",
+   "slug": "marrowby-practice",
+   "player": "Marrowby Practice",
+   "tab": "Releases",
+   "region": "UKI",
+   "headline": "Marrowby Practice adds AML check step to client onboarding",
+   "impact": 4,
+   "source": "Example source (fictional), 2026-12-22"
+  },
+  {
+   "at": "2026-12-22 11:00",
+   "slug": "vaultmere",
+   "player": "Vaultmere",
+   "tab": "Security and certifications",
+   "region": "ANZ",
+   "headline": "Vaultmere completes a government security assessment in Australia",
+   "impact": 3,
+   "source": "Example source (fictional), 2026-12-22"
+  },
+  {
+   "at": "2026-12-22 15:00",
+   "slug": "pebbleshare",
+   "player": "Pebbleshare",
+   "tab": "Pricing and partners",
+   "region": "US",
+   "headline": "Pebbleshare moves data rooms into its mid-tier plan",
+   "impact": 4,
+   "source": "Example source (fictional), 2026-12-22"
+  },
+  {
+   "at": "2026-12-23 09:00",
+   "slug": "inkwise-sign",
+   "player": "Inkwise Sign",
+   "tab": "News and announcements",
+   "region": "US",
+   "headline": "Inkwise Sign opens a connector for AI assistants",
+   "impact": 2,
+   "source": "Example source (fictional), 2026-12-23"
+  },
+  {
+   "at": "2026-12-23 10:00",
+   "slug": "tallowtax",
+   "player": "Tallowtax",
+   "tab": "Hiring",
+   "region": "UKI",
+   "headline": "Tallowtax posts 6 UK account executive roles",
+   "impact": 3,
+   "source": "Example source (fictional), 2026-12-23"
+  },
+  {
+   "at": "2026-12-23 14:00",
+   "slug": "quillery-legal",
+   "player": "Quillery Legal",
+   "tab": "Releases",
+   "region": "UKI",
+   "headline": "Quillery Legal redesigns its client portal",
+   "impact": 3,
+   "source": "Example source (fictional), 2026-12-23"
+  },
+  {
+   "at": "2026-12-24 09:00",
+   "slug": "halcyra-cloud",
+   "player": "Halcyra Cloud",
+   "tab": "Reviews and analysts",
+   "region": "US",
+   "headline": "Halcyra Cloud named a leader in an analyst ranking (public summary)",
+   "impact": 2,
+   "source": "Example source (fictional), 2026-12-24"
+  },
+  {
+   "at": "2026-12-24 12:00",
+   "slug": "granite-rooms",
+   "player": "Granite Rooms",
+   "tab": "Releases",
+   "region": "UKI",
+   "headline": "Granite Rooms adds bulk AI redaction",
+   "impact": 3,
+   "source": "Example source (fictional), 2026-12-24"
+  },
+  {
+   "at": "2026-12-24 17:00",
+   "slug": "tallowtax",
+   "player": "Tallowtax",
+   "tab": "Content and webinars",
+   "region": "US",
+   "headline": "Tallowtax publishes a \"switch from Lumen Files\" comparison page",
+   "impact": 5,
+   "source": "Example source (fictional), 2026-12-24"
+  },
+  {
+   "at": "2026-12-24 18:00",
+   "slug": "kowhai-files",
+   "player": "Kowhai Files",
+   "tab": "Events",
+   "region": "ANZ",
+   "headline": "Kowhai Files sponsors a regional accountants conference (Feb 2027)",
+   "impact": 2,
+   "source": "Example source (fictional), 2026-12-24"
+  },
+  {
+   "at": "2026-12-24 19:00",
+   "slug": "halcyra-cloud",
+   "player": "Halcyra Cloud",
+   "tab": "Events",
+   "region": "UKI",
+   "headline": "Halcyra Cloud announces a London customer summit (Mar 2027)",
+   "impact": 2,
+   "source": "Example source (fictional), 2026-12-24"
+  },
+  {
+   "at": "2026-12-24 20:00",
+   "slug": "pebbleshare",
+   "player": "Pebbleshare",
+   "tab": "Marketplaces and signals",
+   "region": "US",
+   "headline": "Pebbleshare listed in a second partner marketplace",
+   "impact": 2,
+   "source": "Example source (fictional), 2026-12-24"
+  }
+ ],
+ "actions": [
+  {
+   "action": "Answer the Tallowtax comparison page with a corrected fact sheet",
+   "owner": "Product marketing",
+   "due": "2027-01-08",
+   "slug": "tallowtax"
+  },
+  {
+   "action": "Refresh the Tallowtax and Kowhai Files battlecards for ANZ tax season",
+   "owner": "Sales enablement",
+   "due": "2027-01-15",
+   "slug": "kowhai-files"
+  },
+  {
+   "action": "Brief UK sellers on Marrowby Practice AML onboarding",
+   "owner": "Sales, UKI",
+   "due": "2027-01-10",
+   "slug": "marrowby-practice"
+  },
+  {
+   "action": "Check data-room packaging against Pebbleshare mid-tier change",
+   "owner": "Product",
+   "due": "2027-01-20",
+   "slug": "pebbleshare"
+  },
+  {
+   "action": "Explore a Fennick ID integration for AU onboarding",
+   "owner": "Partner team",
+   "due": "2027-01-31",
+   "slug": "fennick-id"
+  }
+ ],
+ "caps": [
+  "Secure file sharing",
+  "Client portal",
+  "Document requests",
+  "E-signature",
+  "Workflow automation",
+  "Data room",
+  "Enterprise governance"
+ ],
+ "wf": [
+  "Client portal",
+  "Document requests",
+  "Native e-signature",
+  "Workflow automation",
+  "Client payments"
+ ],
+ "gov": [
+  "SOC 2 report",
+  "ISO 27001",
+  "Government authorisation",
+  "Local data in US, UK and AU",
+  "Single sign-on",
+  "Admin audit log"
+ ],
+ "max_announcements": 9,
+ "kpis": {
+  "players": 15,
+  "scored": 12,
+  "sources": 1500,
+  "signals": 15,
+  "rising": 5,
+  "actions": 5
+ }
+}

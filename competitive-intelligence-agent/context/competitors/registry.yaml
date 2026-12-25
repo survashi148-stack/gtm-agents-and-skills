@@ -1,0 +1,516 @@
+# Competitor registry: FICTIONAL SAMPLE. "Lumen Files" and every player below are made up.
+# Replace these entries with your own, one per player. Field guide: ../taxonomy.md.
+# Every real entry needs a source URL per fact, or [TO VERIFY]. Quote yes and no values.
+
+competitors:
+- slug: halcyra-cloud
+  name: Halcyra Cloud
+  owner: Fictional
+  hq: Fictional
+  relationship: direct
+  scope: horizontal
+  vertical: null
+  ring: 1
+  category: content-collaboration
+  one_liner: Horizontal content cloud with bundled e-signature and AI agents.
+  overlap:
+  - SFS
+  - ES
+  - CP
+  - WF
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves:
+  - date: &id001 2026-12-25
+    move: Halcyra Cloud announces agent builder for content workflows
+    url: https://example.com/fictional
+  - date: *id001
+    move: Halcyra Cloud named a leader in an analyst ranking (public summary)
+    url: https://example.com/fictional
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 1
+  in_landscape_doc: true
+  checked: *id001
+- slug: pebbleshare
+  name: Pebbleshare
+  owner: Fictional
+  hq: Fictional
+  relationship: direct
+  scope: horizontal
+  vertical: null
+  ring: 1
+  category: content-collaboration
+  one_liner: SMB file sharing with tracked links, data rooms and e-signature.
+  overlap:
+  - SFS
+  - FR
+  - ES
+  - VDR
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves:
+  - date: *id001
+    move: Pebbleshare moves data rooms into its mid-tier plan
+    url: https://example.com/fictional
+  - date: *id001
+    move: Pebbleshare listed in a second partner marketplace
+    url: https://example.com/fictional
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 1
+  in_landscape_doc: true
+  checked: *id001
+- slug: vaultmere
+  name: Vaultmere
+  owner: Fictional
+  hq: Fictional
+  relationship: direct
+  scope: horizontal
+  vertical: null
+  ring: 1
+  category: mft-secure-email
+  one_liner: Security-first secure exchange, forms and file transfer for regulated buyers.
+  overlap:
+  - SFS
+  - FR
+  - WF
+  - MFT
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: partial
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves:
+  - date: *id001
+    move: Vaultmere completes a government security assessment in Australia
+    url: https://example.com/fictional
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 1
+  in_landscape_doc: true
+  checked: *id001
+- slug: fernway-portal
+  name: Fernway Portal
+  owner: Fictional
+  hq: Fictional
+  relationship: direct
+  scope: horizontal
+  vertical: null
+  ring: 4
+  category: client-portal
+  one_liner: White-label client portal and data room, strong in UK public sector.
+  overlap:
+  - CP
+  - SFS
+  - VDR
+  regions:
+    US:
+      presence: partial
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: unknown
+      note: ''
+  data_residency: Fictional
+  recent_moves: []
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 2
+  in_landscape_doc: true
+  checked: *id001
+- slug: tallowtax
+  name: Tallowtax
+  owner: Fictional
+  hq: Fictional
+  relationship: direct
+  scope: vertical
+  vertical: accounting
+  ring: 3
+  category: practice-management
+  one_liner: Accounting practice suite with bundled portal, requests and unlimited e-signature.
+  overlap:
+  - CP
+  - FR
+  - ES
+  - WF
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves:
+  - date: *id001
+    move: Tallowtax adds AU tax-season request templates
+    url: https://example.com/fictional
+  - date: *id001
+    move: Tallowtax posts 6 UK account executive roles
+    url: https://example.com/fictional
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 1
+  in_landscape_doc: true
+  checked: *id001
+- slug: marrowby-practice
+  name: Marrowby Practice
+  owner: Fictional
+  hq: Fictional
+  relationship: direct
+  scope: vertical
+  vertical: accounting
+  ring: 3
+  category: practice-management
+  one_liner: UK and Ireland practice management with a branded portal and e-signature.
+  overlap:
+  - CP
+  - FR
+  - ES
+  - WF
+  regions:
+    US:
+      presence: 'no'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: partial
+      note: ''
+  data_residency: Fictional
+  recent_moves:
+  - date: *id001
+    move: Marrowby Practice adds AML check step to client onboarding
+    url: https://example.com/fictional
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 1
+  in_landscape_doc: true
+  checked: *id001
+- slug: kowhai-files
+  name: Kowhai Files
+  owner: Fictional
+  hq: Fictional
+  relationship: direct
+  scope: vertical
+  vertical: accounting
+  ring: 4
+  category: dms
+  one_liner: Document management built on the ecosystem suite, with a portal and e-signature.
+  overlap:
+  - CP
+  - FR
+  - ES
+  - SFS
+  regions:
+    US:
+      presence: partial
+      note: ''
+    UKI:
+      presence: partial
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves:
+  - date: *id001
+    move: Kowhai Files listed on the Wattlebooks app store with a 30-day trial
+    url: https://example.com/fictional
+  - date: *id001
+    move: Kowhai Files sponsors a regional accountants conference (Feb 2027)
+    url: https://example.com/fictional
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 1
+  in_landscape_doc: true
+  checked: *id001
+- slug: granite-rooms
+  name: Granite Rooms
+  owner: Fictional
+  hq: Fictional
+  relationship: direct
+  scope: horizontal
+  vertical: null
+  ring: 1
+  category: data-room
+  one_liner: Virtual data room for M&A and audits, with AI redaction. Direct for the data-room use case only.
+  overlap:
+  - VDR
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves:
+  - date: *id001
+    move: Granite Rooms adds bulk AI redaction
+    url: https://example.com/fictional
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 2
+  in_landscape_doc: true
+  checked: *id001
+- slug: inkwise-sign
+  name: Inkwise Sign
+  owner: Fictional
+  hq: Fictional
+  relationship: indirect
+  scope: horizontal
+  vertical: null
+  ring: 2
+  category: e-signature
+  one_liner: E-signature and agreement workflows; also integrated by many portals.
+  overlap:
+  - ES
+  - WF
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves:
+  - date: *id001
+    move: Inkwise Sign opens a connector for AI assistants
+    url: https://example.com/fictional
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 1
+  in_landscape_doc: true
+  checked: *id001
+- slug: orbitsuite
+  name: Orbitsuite
+  owner: Fictional
+  hq: Fictional
+  relationship: indirect
+  scope: horizontal
+  vertical: null
+  ring: 2
+  category: suite
+  one_liner: Productivity suite with built-in sharing; a "good enough" substitute.
+  overlap:
+  - SFS
+  - ES
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves: []
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 2
+  in_landscape_doc: true
+  checked: *id001
+- slug: quillery-legal
+  name: Quillery Legal
+  owner: Fictional
+  hq: Fictional
+  relationship: indirect
+  scope: vertical
+  vertical: legal
+  ring: 3
+  category: practice-management
+  one_liner: Legal practice management with an included client portal.
+  overlap:
+  - CP
+  - SFS
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves:
+  - date: *id001
+    move: Quillery Legal redesigns its client portal
+    url: https://example.com/fictional
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 2
+  in_landscape_doc: true
+  checked: *id001
+- slug: saltmarsh-hr
+  name: Saltmarsh HR
+  owner: Fictional
+  hq: Fictional
+  relationship: indirect
+  scope: vertical
+  vertical: hr
+  ring: 3
+  category: practice-management
+  one_liner: SMB HR with employee document storage and e-signed policies.
+  overlap:
+  - SFS
+  - ES
+  regions:
+    US:
+      presence: 'no'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'no'
+      note: ''
+  data_residency: Fictional
+  recent_moves: []
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 3
+  in_landscape_doc: true
+  checked: *id001
+- slug: wattlebooks
+  name: Wattlebooks
+  owner: Fictional
+  hq: Fictional
+  relationship: complementary
+  scope: horizontal
+  vertical: null
+  ring: ecosystem
+  category: accounting-platform
+  one_liner: Accounting platform the product integrates with; an app-store channel to accountants.
+  overlap:
+  - WF
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves: []
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 2
+  in_landscape_doc: true
+  checked: *id001
+- slug: fennick-id
+  name: Fennick ID
+  owner: Fictional
+  hq: Fictional
+  relationship: complementary
+  scope: horizontal
+  vertical: null
+  ring: ecosystem
+  category: identity-aml
+  one_liner: Identity and AML checks at client onboarding; a natural integration partner.
+  overlap: []
+  regions:
+    US:
+      presence: 'no'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves: []
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 3
+  in_landscape_doc: true
+  checked: *id001
+- slug: the-ecosystem-suite
+  name: The ecosystem suite
+  owner: Fictional
+  hq: Fictional
+  relationship: complementary
+  scope: horizontal
+  vertical: null
+  ring: ecosystem
+  category: suite
+  one_liner: The productivity platform the product extends. Never treated as a competitor.
+  overlap: []
+  regions:
+    US:
+      presence: 'yes'
+      note: ''
+    UKI:
+      presence: 'yes'
+      note: ''
+    ANZ:
+      presence: 'yes'
+      note: ''
+  data_residency: Fictional
+  recent_moves: []
+  sources:
+  - https://example.com/fictional
+  also: Fictional sample entry.
+  tier: 2
+  in_landscape_doc: true
+  checked: *id001

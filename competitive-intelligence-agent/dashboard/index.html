@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitor intelligence dashboard (demo with fictional data)</title>
+<meta name="claude:search" content="A demo competitor intelligence dashboard with fictional data: a threat board by region, a positioning map, capability comparison, a feed of competitor signals and the scoring method, grouped into tabs. Light panels with a rust accent. Also known as a competitive landscape dashboard or CI tracker.">
+<meta name="description" content="A click-through demo of an AI competitive intelligence dashboard: threat scores from measured inputs, a positioning map, hourly GTM signals and weekly actions. Every company, name and number is fictional.">
+<meta property="og:title" content="Competitor intelligence dashboard: demo with fictional data">
+<meta property="og:description" content="Threat scores from measured inputs, a positioning map, GTM signals and weekly actions for a fictional SaaS product. Part of a portfolio case study by Urvashi.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="style.css">
+<style>
+.demo-note{border:1px dashed var(--cds-color-border-strong);border-radius:var(--cds-radius);padding:12px 16px;margin:0 0 16px;background:var(--color-panel)}
+.demo-note b{display:block;margin-bottom:4px}
+.demo-note ol{margin:6px 0 0;padding-left:18px}
+.pill{display:inline-block;border-radius:999px;padding:1px 8px;font-size:12px;font-weight:600;white-space:nowrap}
+.pill.High{background:#fee4e2;color:#b42318}.pill.Elevated{background:#fdead7;color:#b54708}.pill.Guarded{background:#fef7c3;color:#854d0e}.pill.Low{background:#eef1f5;color:#475569}
+.trend-up{color:var(--color-bad)}.trend-steady{color:var(--color-fg-muted)}
+.heat{display:grid;gap:4px}
+.heat .cell{border-radius:6px;padding:6px 4px;text-align:center;min-height:30px;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+.ci-namelink{appearance:none;border:0;background:none;padding:0;color:var(--color-accent);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.chk{font-size:12px}.chk td:first-child{white-space:nowrap}
+.yes{color:var(--color-ok);font-weight:600}.part{color:var(--color-warn);font-weight:600}.no{color:var(--color-fg-muted)}
+.foot{margin-top:24px;border-top:1px solid var(--color-border-line);padding-top:12px}
+</style>
+</head>
+<body>
+<div class="ci" id="ci-root">
+  <header class="ci-head">
+    <div>
+      <h1>Competitor intelligence dashboard</h1>
+      <p class="lede" id="takeaway">—</p>
+      <p class="muted">Demo for a fictional product, "Lumen Files", a client portal and secure file-sharing SaaS. Every company, name, score and source on this page is made up. Regions: US, UK and Ireland, Australia and New Zealand.</p>
+    </div>
+    <p><a href="../index.html">Read the case study →</a></p>
+  </header>
+
+  <div class="demo-note" role="note">
+    <b>How to read this demo</b>
+    The real dashboard tracks 65+ competitors from 1,500+ public sources, refreshes GTM signals hourly and the full data daily. This copy keeps its design and tabs with fictional data, so you can click through safely.
+    <ol>
+      <li><b>Summary</b> shows this week's threat board, the positioning map and the actions, each with an owner.</li>
+      <li><b>Compare</b> lines rivals up by capability, type and region. Pick any rival in the drill-down.</li>
+      <li><b>GTM signals</b> is the feed of competitor moves, split by kind.</li>
+      <li><b>Method</b> shows how every threat score is worked out from four measured inputs.</li>
+    </ol>
+  </div>
+
+  <div class="ci-filters" role="group" aria-label="Filters">
+    <label>Region
+      <select class="dash-select" id="f-region">
+        <option value="all">All regions</option><option value="us">US</option><option value="uki">UK and Ireland</option><option value="anz">Australia and NZ</option>
+      </select>
+    </label>
+    <label>Type
+      <select class="dash-select" id="f-type">
+        <option value="all">All types</option><option value="direct">Direct</option><option value="indirect">Indirect</option><option value="complementary">Complementary</option>
+      </select>
+    </label>
+    <span class="muted" id="filtercount">—</span>
+  </div>
+
+  <nav class="ci-groups" aria-label="Sections">
+    <button type="button" class="ci-group on" data-group-btn="summary"><b>Summary</b><span>Where we stand · 1 tab</span></button>
+    <button type="button" class="ci-group" data-group-btn="scope"><b>Scope</b><span>Who is tracked and why · 1 tab</span></button>
+    <button type="button" class="ci-group" data-group-btn="compare"><b>Compare</b><span>Rivals side by side · 3 tabs</span></button>
+    <button type="button" class="ci-group" data-group-btn="signals"><b>GTM signals</b><span>What rivals are doing · 10 tabs</span></button>
+    <button type="button" class="ci-group" data-group-btn="method"><b>Method</b><span>How it is built · 3 tabs</span></button>
+  </nav>
+  <nav class="ci-tabs" role="tablist" aria-label="Tabs in this section" id="tabs"></nav>
+
+  <section data-tab="overview">
+    <div class="ci-card wide ci-brief" id="brief"></div>
+    <div class="ci-kpis" id="kpis"></div>
+    <div class="ci-card wide"><h2>Threat by competitor and region</h2>
+      <p class="muted">1 is low, 5 is critical, from 4 measured inputs (Method tab). † scored on 3 inputs, listed after.</p>
+      <div id="heatmap"></div></div>
+    <div class="ci-grid two">
+      <div class="ci-card"><h2>Positioning map</h2>
+        <p class="muted">Across: client workflow checklist. Up: governance checklist. Each 0 to 10. Dot size is threat. Tap a dot.</p>
+        <div class="ci-chart tall" id="posmap" role="img" aria-label="Scatter of rivals by client workflow and governance checklist scores"></div></div>
+      <div class="ci-card"><h2>Checklist behind the dot</h2><div id="mapdetail"><p class="muted">Tap a dot on the map.</p></div></div>
+    </div>
+    <div class="ci-card wide"><h2>This week's actions, in order of threat</h2><div class="ci-tablewrap" id="actions"></div></div>
+  </section>
+
+  <section data-tab="scope" hidden>
+    <div class="ci-grid" id="scope"></div>
+  </section>
+
+  <section data-tab="compare" hidden>
+    <div class="ci-card wide"><h2>Capability overlap</h2><p class="muted">What each rival's own pages show, against Lumen Files' capabilities.</p><div class="ci-tablewrap" id="matrix"></div></div>
+  </section>
+  <section data-tab="landscape" hidden>
+    <div class="ci-card wide"><h2>Landscape by type and scope</h2><div class="ci-tablewrap" id="landcounts"></div></div>
+    <div class="ci-card wide"><h2>Every player</h2><div class="ci-tablewrap" id="landlist"></div></div>
+  </section>
+  <section data-tab="competitor" hidden>
+    <div class="ci-filters"><label>Rival <select class="dash-select" id="pick"></select></label></div>
+    <div class="ci-card wide" id="profile"></div>
+  </section>
+
+  <section data-tab="feed" hidden>
+    <div class="ci-card wide"><h2 id="feedtitle">Signals</h2><p class="muted" id="feednote"></p><div class="ci-tablewrap" id="feed"></div></div>
+  </section>
+
+  <section data-tab="scoring" hidden>
+    <div class="ci-card wide"><h2>Threat score: one formula, measured inputs only</h2>
+      <p>Four inputs, each turned into a value from 0 to 1 by a fixed rule, with equal weights: <b>capability overlap</b>, <b>regional overlap</b>, <b>announcements in the last 90 days</b> (÷ the highest count) and <b>search reach</b> (domain rating ÷ 100).</p>
+      <p><b>Score = 1 + 4 × (sum of the four inputs ÷ 4)</b>. An input that can't be read is marked not found, never guessed: the rival is scored on 3 and listed after (†). Unknown regional presence counts as 0. The last column shows the best and worst rank when any one input is left out.</p>
+      <div class="ci-tablewrap" id="model"></div></div>
+  </section>
+  <section data-tab="parameters" hidden>
+    <div class="ci-card wide"><h2>Parameters monitored</h2><div class="ci-tablewrap" id="params"></div></div>
+  </section>
+  <section data-tab="sources" hidden>
+    <div class="ci-card wide"><h2>Sources and gaps</h2><div class="ci-tablewrap" id="sources"></div>
+      <p class="muted">The real build rotates through 1,500+ sources so each is read at least once a month. Pages that block automated reading are listed as unreachable and never worked around.</p></div>
+  </section>
+
+  <p class="muted foot">Demo with fictional data. Built with an AI agent (Claude). <a href="../index.html">Case study</a> · <a href="https://github.com/survashi148-stack/gtm-agents-and-skills/tree/main/competitive-intelligence-agent">Files on GitHub</a></p>
+</div>
+<script src="data/demo-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

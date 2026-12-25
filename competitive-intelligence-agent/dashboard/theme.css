@@ -1,0 +1,26 @@
+/* Design tokens the Claude runtime normally provides, so the page looks the same on its own. */
+:root {
+  --font-anthropic-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-anthropic-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --color-bg: #faf9f5; --color-panel: #ffffff; --color-fg: #1f1e1d; --color-fg-muted: #6b6a66;
+  --color-accent: #c96442; --color-border-line: #e5e3dc; --color-ok: #2f7d4f; --color-bad: #b4372f; --color-warn: #a66a00;
+  --cds-text-secondary: #6b6a66; --cds-color-border-strong: #b9b6ab; --cds-border: #e5e3dc;
+  --cds-chart-axis: #b9b6ab; --cds-chart-grid: #eeece6; --cds-chart-reference: #8a877f;
+  --cds-surface-popover: #ffffff; --cds-shadow-popover: 0 4px 16px rgba(0,0,0,.12);
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 16px; --cds-pad-md: 16px; --cds-pad-lg: 24px; --cds-radius: 10px;
+  --cds-font-size-caption: 12px; --cds-font-size-body: 14px; --cds-font-size-heading: 18px; --cds-font-size-title: 28px;
+  --cds-font-weight-medium: 600;
+  --c1: #c96442; --c2: #3b6ea8; --c3: #4f8a5b; --c4: #9a6bb0; --c5: #c49a2c; --c6: #5a8f99;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1f1e1d; --color-panel: #2a2927; --color-fg: #f0eee6; --color-fg-muted: #a8a59c;
+    --color-accent: #d97757; --color-border-line: #3d3b37; --cds-text-secondary: #a8a59c; --cds-color-border-strong: #5c5a54;
+    --cds-border: #3d3b37; --cds-chart-axis: #5c5a54; --cds-chart-grid: #34322f; --cds-surface-popover: #2a2927;
+  }
+}
+html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); }
+body { padding: 16px; max-width: 1400px; margin: 0 auto; }
+.dash-select { font: inherit; padding: 4px 6px; border: 1px solid var(--color-border-line); border-radius: 6px; background: var(--color-panel); color: var(--color-fg); }
+a { color: var(--color-accent); }

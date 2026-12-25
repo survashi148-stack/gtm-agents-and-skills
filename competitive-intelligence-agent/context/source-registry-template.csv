@@ -1,0 +1,7 @@
+id,name,url_or_query,type,region,vertical,competitors,access_method,status,last_read,notes
+S0001,Halcyra Cloud: newsroom,https://example.com/halcyra/news,Competitor page,US;UKI;ANZ,horizontal,halcyra-cloud,"Page read in full",not yet read,,fictional example row
+S0002,Halcyra Cloud: pricing,https://example.com/halcyra/pricing,Pricing,US;UKI;ANZ,horizontal,halcyra-cloud,"Page read in full; record billing basis",not yet read,,fictional example row
+S0003,Tallowtax: release notes,https://example.com/tallowtax/releases,Release notes,US;UKI;ANZ,accounting,tallowtax,"Page read in full",not yet read,,fictional example row
+S0004,"[Regional trade press, e.g. an accounting weekly]",[URL],Trade press,UKI,accounting,,"RSS or page read",not yet read,,
+S0005,"[Review site category page]",[URL],Reviews,US;UKI;ANZ,horizontal,,"Themes only, never reviewer names",not yet read,,
+S0006,"[Company database: funding and M&A]",[connector or URL],Company data,US;UKI;ANZ,,,"Connector; cite read date",not yet read,,
