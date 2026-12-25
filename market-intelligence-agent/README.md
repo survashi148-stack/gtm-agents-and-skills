@@ -41,3 +41,5 @@ Sources (about 300, in tiers)
 ```
 
 All sample data in this repository is fictional.
+
+See also the [competitive intelligence agent](../competitive-intelligence-agent/), which tracks competitors in the same market.

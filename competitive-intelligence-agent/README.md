@@ -7,10 +7,13 @@ GTM teams, through a weekly digest, a monthly round-up and a live dashboard.
 I designed it for a B2B file-sharing and client-workflow SaaS selling to professional
 services in the US, the UK and Ireland, and Australia and New Zealand.
 
-**Case study:** [open the page](https://survashi148-stack.github.io/gtm-agents-and-skills/competitive-intelligence-agent/) ·
+**Case study:** [open the page](https://survashi148-stack.github.io/gtm-agents-and-skills/competitive-intelligence-agent/)
+
 **Demo dashboard (fictional data):** [click through it](https://survashi148-stack.github.io/gtm-agents-and-skills/competitive-intelligence-agent/dashboard/)
 
-This folder holds the case study, a demo dashboard and a generic, reusable version of the
+See also the [market intelligence agent](../market-intelligence-agent/), which feeds this one.
+
+This repository folder holds the case study, a demo dashboard and a generic, reusable version of the
 agent. Company names, real competitor research and report content are left out; the demo
 uses a fictional product, "Lumen Files", and made-up rivals.
 
